@@ -1,9 +1,9 @@
-☕ Coffee Sales Analysis – Excel Project
-📌 Project Overview
+Coffee Sales Analysis – Excel Project
+Project Overview
 
 This project analyzes coffee sales data to uncover key business insights such as revenue trends, top-performing products, customer behavior, and regional performance. The goal is to support data-driven decision-making using Microsoft Excel.
 
-🎯 Objectives
+ Objectives
 
 Analyze total sales and revenue trends over time
 
@@ -13,7 +13,7 @@ Evaluate customer purchasing patterns
 
 Compare sales performance across regions and time periods
 
-📊 Dataset Description
+ Dataset Description
 
 The dataset contains coffee sales transactions with the following key fields:
 
@@ -31,7 +31,7 @@ Total Sales
 
 Customer / Region
 
-🛠 Tools & Skills Used
+ Tools & Skills Used
 
 Microsoft Excel
 
@@ -43,7 +43,7 @@ Excel Functions (SUMIFS, VLOOKUP/XLOOKUP, IF, TEXT)
 
 Dashboard Design & Data Visualization
 
-📈 Analysis & Key Insights
+ Analysis & Key Insights
 
 Identified top-selling coffee products contributing the highest revenue
 
@@ -53,7 +53,7 @@ Analyzed customer and regional performance to highlight growth opportunities
 
 Built an interactive dashboard for quick insight and reporting
 
-📉 Dashboard Features
+ Dashboard Features
 
 Total Revenue & Total Sales KPIs
 
@@ -65,7 +65,7 @@ Top Products & Regions
 
 Interactive slicers for filtering by date, product, and region
 
-✅ Outcomes & Impact
+ Outcomes & Impact
 
 Improved visibility into sales performance
 
@@ -75,11 +75,11 @@ Demonstrated strong Excel analytical and visualization skills
 
 Created a business-ready dashboard suitable for management reporting
 
-📁 Files Included
+ Files Included
 
 Coffee_Sales_Analysis.xlsx – Cleaned data, pivot tables, and dashboard
 
-🚀 Future Improvements
+ Future Improvements
 
 Add profitability and cost analysis
 
