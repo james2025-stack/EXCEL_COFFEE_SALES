@@ -89,4 +89,4 @@ The dataset contains coffee sales transactions with the following key fields:
 
 3.Expand analysis with customer segmentation
 
-Author:JAMES GITHAE MASAULU
+AUTHOR: JAMES GITHAE MASAULU
