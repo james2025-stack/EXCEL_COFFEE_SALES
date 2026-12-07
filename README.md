@@ -5,86 +5,88 @@ This project analyzes coffee sales data to uncover key business insights such as
 
 ![Coffee Sales Dashboard](coffeedashboard.png)
 
- Objectives
+ OBJECTIVES
 
-Analyze total sales and revenue trends over time
+1.Analyze total sales and revenue trends over time.
 
-Identify best-selling coffee types and products
+2.Identify best-selling coffee types and products.
 
-Evaluate customer purchasing patterns
+3.Evaluate customer purchasing patterns.
 
-Compare sales performance across regions and time periods
+4.Compare sales performance across regions and time periods.
 
- Dataset Description
+ DATASET DESCRIPTION
 
 The dataset contains coffee sales transactions with the following key fields:
 
-Order Date
+-Order Date
 
-Coffee Type
+-Coffee Type
 
-Product Category
+-Product Category
 
-Quantity Sold
+-Quantity Sold
 
-Unit Price
+-Unit Price
 
-Total Sales
+-Total Sales
 
-Customer / Region
+-Customer / Region
 
- Tools & Skills Used
+ TOOLS AND SKILLS USED
 
-Microsoft Excel
+-Microsoft Excel
 
-Data Cleaning & Preparation
+-Data Cleaning & Preparation
 
-Pivot Tables & Pivot Charts
+-Pivot Tables & Pivot Charts
 
-Excel Functions (SUMIFS, VLOOKUP/XLOOKUP, IF, TEXT)
+-Excel Functions (SUMIFS, VLOOKUP/XLOOKUP, IF, TEXT)
 
-Dashboard Design & Data Visualization
+-Dashboard Design & Data Visualization
 
- Analysis & Key Insights
+ ANALYSIS AND KEY INSIGHTS
 
-Identified top-selling coffee products contributing the highest revenue
+1.Identified top-selling coffee products contributing the highest revenue
 
-Discovered seasonal sales trends and peak sales periods
+2.Discovered seasonal sales trends and peak sales periods
 
-Analyzed customer and regional performance to highlight growth opportunities
+3.Analyzed customer and regional performance to highlight growth opportunities
 
-Built an interactive dashboard for quick insight and reporting
+4.Built an interactive dashboard for quick insight and reporting
 
- Dashboard Features
+ DASHBOARD FEATURES
 
-Total Revenue & Total Sales KPIs
+-Total Revenue & Total Sales KPIs
 
-Sales by Coffee Type
+-Sales by Coffee Type
 
-Monthly / Yearly Sales Trends
+-Monthly / Yearly Sales Trends
 
-Top Products & Regions
+-Top Products & Regions
 
-Interactive slicers for filtering by date, product, and region
+-Interactive slicers for filtering by date, product, and region
 
- Outcomes & Impact
+ OUTCOMES AND IMPACT
 
-Improved visibility into sales performance
+1.Improved visibility into sales performance
 
-Enabled quick comparison of products and regions
+2.Enabled quick comparison of products and regions
 
-Demonstrated strong Excel analytical and visualization skills
+3.Demonstrated strong Excel analytical and visualization skills
 
-Created a business-ready dashboard suitable for management reporting
+4.Created a business-ready dashboard suitable for management reporting
 
- Files Included
+ FILES INCLUDED
 
-Coffee_Sales_Analysis.xlsx – Cleaned data, pivot tables, and dashboard
+-Coffee_Sales_Analysis.xlsx – Cleaned data, pivot tables, and dashboard
 
- Future Improvements
+ FUTURE IMPROVEMENTS
 
-Add profitability and cost analysis
+1.Add profitability and cost analysis
 
-Automate data refresh using Power Query
+2.Automate data refresh using Power Query
 
-Expand analysis with customer segmentation
+3.Expand analysis with customer segmentation
+
+Author:JAMES GITHAE MASAULU
