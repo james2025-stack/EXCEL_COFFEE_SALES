@@ -3,6 +3,8 @@ Project Overview
 
 This project analyzes coffee sales data to uncover key business insights such as revenue trends, top-performing products, customer behavior, and regional performance. The goal is to support data-driven decision-making using Microsoft Excel.
 
+![Coffee Sales Dashboard](coffeedashboard.png)
+
  Objectives
 
 Analyze total sales and revenue trends over time
